@@ -1,0 +1,3 @@
+[submodule "engine/gemrb"]
+	path = engine/gemrb
+	url = https://github.com/brendanboyle87/gemrb.git
